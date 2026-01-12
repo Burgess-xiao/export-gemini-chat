@@ -1,0 +1,135 @@
+.app-container {
+  width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: left;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.form-label {
+  min-width: 120px;
+  font-weight: 500;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.form-input {
+  flex: 1;
+  padding: 0.6em 1em;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 1em;
+  font-family: inherit;
+  transition: border-color 0.25s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #646cff;
+}
+
+.form-input::placeholder {
+  color: #888;
+}
+
+.submit-button {
+  margin-left: 120px;
+  padding: 0.8em 2em;
+  font-size: 1em;
+  font-weight: 500;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #535bf2;
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.response-container {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+.response-container h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.2em;
+}
+
+.response-text {
+  margin: 0;
+  padding: 1rem;
+  background-color: #0a0a0a;
+  border-radius: 4px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  max-height: 500px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+@media (prefers-color-scheme: light) {
+  .form-input {
+    border-color: #ccc;
+    background-color: #ffffff;
+    color: #213547;
+  }
+
+  .response-container {
+    background-color: #f9f9f9;
+    border-color: #ccc;
+  }
+
+  .response-text {
+    background-color: #ffffff;
+    color: #213547;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-label {
+    min-width: auto;
+    text-align: left;
+  }
+
+  .form-input {
+    width: 100%;
+  }
+
+  .submit-button {
+    margin-left: 0;
+    width: 100%;
+  }
+}
